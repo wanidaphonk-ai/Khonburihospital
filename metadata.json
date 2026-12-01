@@ -1,0 +1,8 @@
+{
+  "name": "โรงพยาบาลครบุรี — แผนที่ 3 มิติ",
+  "description": "Interactive 3D Low-Poly Map of Khon Buri Hospital (โรงพยาบาลครบุรี) with 360-degree camera controls, clickable Thai building labels, left navigation menu, and Day/Night lighting transition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
